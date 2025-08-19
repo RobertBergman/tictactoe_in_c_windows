@@ -1,0 +1,73 @@
+
+COMPILATION INSTRUCTIONS FOR WINDOWS 11
+========================================
+
+METHOD 1: Using Command Prompt with GCC
+----------------------------------------
+1. Install MinGW-w64 (if not already installed):
+   - Download from: https://www.mingw-w64.org/downloads/
+   - Or install via Chocolatey: choco install mingw
+
+2. Open Command Prompt in the game directory
+
+3. Compile using one of these commands:
+   gcc -o tictactoe.exe tictactoe.c
+   OR
+   gcc -Wall -Wextra -O2 -o tictactoe.exe tictactoe.c
+
+4. Run the game:
+   tictactoe.exe
+
+
+METHOD 2: Using PowerShell Script
+----------------------------------
+1. Open PowerShell in the game directory
+
+2. Run the build script:
+   .\build.ps1
+
+3. Run the game:
+   .\tictactoe.exe
+
+
+METHOD 3: Using Batch File
+---------------------------
+1. Double-click build.bat
+   OR
+   Open Command Prompt and run:
+   build.bat
+
+2. Run the game:
+   tictactoe.exe
+
+
+METHOD 4: Using Visual Studio Developer Command Prompt
+-------------------------------------------------------
+1. Open "Developer Command Prompt for Visual Studio"
+
+2. Navigate to the game directory
+
+3. Compile with MSVC:
+   cl tictactoe.c /Fe:tictactoe.exe
+
+4. Run the game:
+   tictactoe.exe
+
+
+METHOD 5: Using Visual Studio Code
+-----------------------------------
+1. Install C/C++ extension
+2. Open the folder in VS Code
+3. Press Ctrl+Shift+B to build
+4. Run the executable from terminal
+
+
+TROUBLESHOOTING
+---------------
+If you get errors about missing headers:
+- Make sure you're using the Windows version of GCC (MinGW)
+- The code is already Windows-compatible
+
+If colors don't work:
+- Make sure you're using Windows Terminal or Command Prompt
+- Colors may not work in some older terminal emulators
